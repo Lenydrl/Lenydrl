@@ -1,9 +1,5 @@
 # Hola, soy Leny 👋
 
-Estudiante de **Tecnologías de la Información e Innovación Digital** en la Universidad Tecnológica de Tulancingo (UTEC), México.
-
-Me gustan las redes, la ciberseguridad y construir herramientas pequeñas que resuelvan problemas reales. Todos mis proyectos funcionan **offline, en un solo archivo HTML y sin instalar nada**.
-
 ## 🚀 Mis proyectos
 
 | Proyecto | Qué hace |
@@ -29,12 +25,4 @@ Me gustan las redes, la ciberseguridad y construir herramientas pequeñas que re
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Cisco Packet Tracer](https://img.shields.io/badge/Cisco_Packet_Tracer-1BA0D7?style=flat&logo=cisco&logoColor=white)
 
-## 📚 Ahora mismo
 
-- **CCNA: Introducción a las Redes** (Cisco NetAcad) — módulos al 100%
-- Construyendo herramientas de redes, seguridad, ciencias e idiomas
-
-## 📊 Estadísticas
-
-![Estadísticas de GitHub](https://github-readme-stats.vercel.app/api?username=Lenydrl&show_icons=true&theme=default)
-![Lenguajes más usados](https://github-readme-stats.vercel.app/api/top-langs/?username=Lenydrl&layout=compact)
